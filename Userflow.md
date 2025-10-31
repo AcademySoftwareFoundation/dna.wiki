@@ -1,11 +1,11 @@
 # Visual Effects Note Taking User-flow Starting Point
 
-> Note: *While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger players in the space. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.*
+> Note: *While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger companies in the industry. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.*
 
 ## Universal Step 1: Organizing by Context
 Sound design, VFX, and editorial in media and entertainment all have similar production mechanics and steps. In VFX, these steps are typically broken up as tasks on which creatives iterate using versions. Multiple tasks may be put together to reach the final shot. The context of any given note becomes metadata to that note that often needs to be specified. The industry standard is to utilize these relationships and, so what task or shot a version and note belongs to can be readily retrieved. This isn’t just a tool feature, it represents the underlying workflow that is essential to correctly pairing notes with other data in VFX.
 
-![diagram_01](https://bucket.camerontarget.com/ASWF/shot.png)
+![diagram_01](https://bucket.camerontarget.com/ASWF/shot_03.png)
 
 Tracking and storing these relationships is what makes tools like ShotGrid, Kitsu, and Ftrack so useful, but can be done outside of those applications too with various spreadsheet applications.
 
