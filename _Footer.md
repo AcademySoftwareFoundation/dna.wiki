@@ -1,0 +1,1 @@
+![aswf_logo](https://github.com/AcademySoftwareFoundation/artwork/blob/main/assets/img/aswf.svg)
