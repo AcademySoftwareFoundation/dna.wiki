@@ -27,7 +27,7 @@ Whether via email or through direct API integration with a production tracking t
 
 ## New Additional Step 2: LLM Summary and Note Recommendation
 
-# INSERT DIAGRAM HERE
+<img width="4264" height="2098" alt="diagram_01" src="https://github.com/user-attachments/assets/1d51efcf-8e5c-4322-ad3b-8609159e7aa8" />
 
 ---
 
