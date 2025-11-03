@@ -19,7 +19,7 @@ The core of any review session is capturing feedback in a way that's actionable 
 ## Universal Step 5: Distributing Notes
 Whether via email or through direct API integration with a production tracking tool, notes need to find their way to the relevant parties. Can think of this as a git-push to remote, where notes are shared for continuing tracking and collaboration. This is also where you'll see applications with options to generate exported files like CSVs or PDFs.
 
-# INSERT DIAGRAM HERE
+<img width="3380" alt="diagram_00" src="https://github.com/user-attachments/assets/430fbbdc-7a83-4cae-a536-87f41545cedb" />
 
 ## New Additional Step 1: AI Transcription
 
