@@ -1,5 +1,3 @@
-# Visual Effects Note Taking User-flow Starting Point
-
 > Note: *While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger companies in the industry. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.*
 
 ## Universal Step 1: Organizing by Context
