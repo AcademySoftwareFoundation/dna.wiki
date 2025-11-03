@@ -5,7 +5,7 @@
 ## Universal Step 1: Organizing by Context
 Sound design, VFX, and editorial in media and entertainment all have similar production mechanics and steps. In VFX, these steps are typically broken up as tasks on which creatives iterate using versions. Multiple tasks may be put together to reach the final shot. The context of any given note becomes metadata to that note that often needs to be specified. The industry standard is to utilize these relationships and, so what task or shot a version and note belongs to can be readily retrieved. This isn’t just a tool feature, it represents the underlying workflow that is essential to correctly pairing notes with other data in VFX.
 
-![diagram_01](https://bucket.camerontarget.com/ASWF/shot_03.png)
+<img width="800" alt="shot_03" src="https://github.com/user-attachments/assets/62a239c8-6886-4113-8545-22da60f487d5" />
 
 Tracking and storing these relationships is what makes tools like ShotGrid, Kitsu, and Ftrack so useful, but can be done outside of those applications too with various spreadsheet applications.
 
