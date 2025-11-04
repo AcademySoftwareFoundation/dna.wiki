@@ -27,6 +27,10 @@ Whether via email or through direct API integration with a production tracking t
 
 <img width="4264" alt="diagram_01" src="https://github.com/user-attachments/assets/7f02c1d7-f921-4f35-929a-c1600284a246" />
 
+## Full Integration with Production Tracking Application
+
+<img width="4264" alt="full_integration_01" src="https://github.com/user-attachments/assets/466ab2fd-8b00-4257-ba45-8bdc81b4c269" />
+
 ---
 
 ## User Story and Flow:
