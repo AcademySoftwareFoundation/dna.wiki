@@ -1,7 +1,7 @@
 > Note: *While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger companies in the industry. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.*
 
 ## Universal Step 1: Organizing by Context
-Notes need to be attached to a context. What is the note on? a recent version? is it for the whole shot, and applied to all versions? The industry standard is to utilize relationships between versions, tasks, shots, sequences and so on. These relationships allow context for a note to be readily retrieved. Tracking and storing these relationships is what makes production tracking software so useful.
+Notes need to be attached to a context. What is the note on? is it a recent version? or for the whole shot, and applied to all versions? The industry standard is to utilize relationships between versions, tasks, shots, sequences and so on. These relationships allow context for a note to be readily retrieved. Tracking and storing these relationships is what makes production tracking software so useful.
 
 ## Universal Step 2: Review Preparation
 To start a review, Coordinators typically prepare media in a playlist that they can load into a review platform for media playback. Once a review platform is chosen, one important thing is to make sure the history of the work (earlier versions, notes) are also accessible for comparison. Many proprietary platforms do this natively.
