@@ -33,7 +33,7 @@ Whether via email or through direct API integration with a production tracking t
 
 ---
 
-## User Story and Flow Without Dailies Notes Assistant:
+## User Story and Flow **Without** Dailies Notes Assistant:
 
 **Name:** Example
 
@@ -58,3 +58,24 @@ Whether via email or through direct API integration with a production tracking t
 | Making On-Media Annotations | Add context to notes by drawing or otherwise annotating directly on media. | Open RV, OS Screenshot, Libre Office Calc | Need to screenshot with limited context e.g frame number. Manually pair with notes. Hard to import elsewhere. | Annotations collected in Libre Office, paired with notes.  |
 | Committing Notes | Save notes once typed. | Libre Office Calc | Separate application, requires some manual setup. Notes not available to other users without shared filesystem access / cloud. | Notes saved available on filesystem. |
 | Pushing / Exporting Notes | Export CSV from Libre Office Calc | Libre Office Calc | Images need to be exported separately.  | CSV and images available for import or email sending.  |
+
+---
+
+## User Story and Flow **With** Dailies Notes Assistant:
+
+**Name:** Example
+
+**Role:** Production Coordinator
+
+**Studio:** Example
+
+**Context:** Visual Effects for Film and Media
+
+**Macro Goal:** To maintain and communicate an accurate and up-to-date record of work done and to be done on media projects.
+
+**Workflow Goal:** To capture and distill important information discussed in dailies meetings to create actionable next steps for artists and team members while supporting the macro goal.
+
+### User-flow Using Open RV, Base OS, and DNA
+
+| Step | User Action | Tools Used | Pain Point | Outcome |
+|---|---|---|---|---|
