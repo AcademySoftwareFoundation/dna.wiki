@@ -1,17 +1,15 @@
 > Note: *While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger companies in the industry. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.*
 
 ## Universal Step 1: Organizing by Context
-Sound design, VFX, and editorial in media and entertainment all have similar production mechanics and steps. In VFX, these steps are typically broken up as tasks on which creatives iterate using versions. Multiple tasks may be put together to reach the final shot. The context of any given note becomes metadata to that note that often needs to be specified. The industry standard is to utilize these relationships and, so what task or shot a version and note belongs to can be readily retrieved. This isn’t just a tool feature, it represents the underlying workflow that is essential to correctly pairing notes with other data in VFX.
+Notes need to be attached to a context. What is the note on? a recent version? is it for the whole shot, and applied to all versions? The industry standard is to utilize relationships between versions, tasks, shots, sequences and so on. These relationships allow context for a note to be readily retrieved. Tracking and storing these relationships is what makes production tracking software so useful.
 
 <img width="800" alt="shot_03" src="https://github.com/user-attachments/assets/62a239c8-6886-4113-8545-22da60f487d5" />
 
-Tracking and storing these relationships is what makes tools like ShotGrid, Kitsu, and Ftrack so useful, but can be done outside of those applications too with various spreadsheet applications.
+## Universal Step 2: Review Preparation
+To start a review, Coordinators typically prepare media in a playlist that they can load into a review platform for media playback. Once a review platform is chosen, one important thing is to make sure the history of the work (earlier versions, notes) are also accessible for comparison. Many proprietary platforms do this natively.
 
-## Universal Step 2: Preparing a Review
-To start a review, Coordinators typically prepare media in a playlist that they can load into a review platform. Once a review platform is chosen, the important thing is to make sure earlier versions of the work are also accessible for comparison. Many proprietary platforms have this natively, Open-RV can do this when integrated with ShotGrid as well.
-
-## Universal Step 3: Review Collaboration
-Every review needs a way to make sure everyone’s talking about the same thing. Many approach this with a presenter - viewer setup, like a google meet with screen sharing. Open-RV has a Live Review feature that allows users to select a version and have that be the version everyone else sees as well. Notes applications typically update to that context as well when presenters move around. SyncSketch has a unique feature worth mentioning where viewers can “leave sync” if they need to go back or forward to reference something, and then rejoin later.
+## Universal Step 3: Media Playback
+Reviewing media means playing back media, and often a way to view that playback collaboratively. Many approach this with a presenter - viewer setup, like a video conference with screen sharing. Open-RV has a Live Review feature that allows users to select a version and have that be the version everyone else sees as well. 
 
 ## Universal Step 4: Taking and Saving Notes and Annotations
 The core of any review session is capturing feedback in a way that's actionable and traceable. Notes in VFX workflows typically fall into several categories: frame-specific notes, overall version feedback, and general task direction. In addition to notes, many review platforms support multiple annotation types including text overlays, drawn shapes, arrows, and freehand sketching directly on the video timeline.
