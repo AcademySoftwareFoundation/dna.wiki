@@ -17,17 +17,19 @@ Whether via email or through direct API integration with a production tracking t
 
 <img width="3380" alt="diagram_00" src="https://github.com/user-attachments/assets/430fbbdc-7a83-4cae-a536-87f41545cedb" />
 
+> The most important base elements of a collaborative media review session.
+
 ## Adding the Dailies Notes Assistant Workflow
 
 <img width="4264" alt="diagram_01" src="https://github.com/user-attachments/assets/7f02c1d7-f921-4f35-929a-c1600284a246" />
 
-Above you can see the DNA backend and frontend added to the note taking process. In a bare-bones standalone version, CSVs are exported from the DNA application for use in a production pipeline. 
+> Above you can see the DNA backend and frontend added to the note taking process. In a bare-bones standalone version, CSVs are exported from the DNA application for use in a production pipeline. 
 
 ## Integrating DNA with a Production Tracking Application
 
 <img width="4264" alt="full_integration_01" src="https://github.com/user-attachments/assets/466ab2fd-8b00-4257-ba45-8bdc81b4c269" />
 
-Above you can see DNA fully integrated with a production tracking application that also integrates with the media player. This allows DNA to pull data from the application as well as push data back when the note taking session is completed. 
+> Above you can see DNA fully integrated with a production tracking application that also integrates with the media player. This allows DNA to pull data from the application as well as push data back when the note taking session is completed. 
 
 ---
 
