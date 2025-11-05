@@ -35,8 +35,6 @@ Whether via email or through direct API integration with a production tracking t
 
 ## Integrating DNA with a Production Tracking Application
 
-<img width="4264" alt="full_integration_01" src="" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/fd02c624-a3ac-457e-aa8e-778f232a5070">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2a54bf3b-5545-4719-9ea1-df9718262764">
