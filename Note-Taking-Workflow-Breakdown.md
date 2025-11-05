@@ -15,19 +15,33 @@ The core of any review session is capturing feedback in a way that's actionable 
 ## Universal Step 5: Distributing Notes
 Whether via email or through direct API integration with a production tracking tool, notes need to find their way to the relevant parties. Can think of this as a git-push to remote, where notes are shared for continuing tracking and collaboration. This is also where you'll see applications with options to generate exported files like CSVs or PDFs.
 
-<img width="3380" alt="diagram_00" src="https://github.com/user-attachments/assets/430fbbdc-7a83-4cae-a536-87f41545cedb" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/0de2cd67-cc79-4ffc-a866-94f5872316d0">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/67f62d35-010b-4704-b805-06231317a6fb">
+  <img width="3380" alt="diagram_00" src="https://github.com/user-attachments/assets/430fbbdc-7a83-4cae-a536-87f41545cedb">
+</picture>
 
 > The most important base elements of a collaborative media review session.
 
 ## Adding the Dailies Notes Assistant Workflow
 
-<img width="4264" alt="diagram_01" src="https://github.com/user-attachments/assets/7f02c1d7-f921-4f35-929a-c1600284a246" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/5cf88120-a8fb-4b3f-9fee-da213e7289e9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/6288a36a-6370-40ae-b965-58c7a19cf066">
+  <img width="4264" alt="diagram_01" src="https://github.com/user-attachments/assets/7f02c1d7-f921-4f35-929a-c1600284a246">
+</picture>
 
 > Above you can see the DNA backend and frontend added to the note taking process. In a bare-bones standalone version, CSVs are exported from the DNA application for use in a production pipeline. 
 
 ## Integrating DNA with a Production Tracking Application
 
-<img width="4264" alt="full_integration_01" src="https://github.com/user-attachments/assets/466ab2fd-8b00-4257-ba45-8bdc81b4c269" />
+<img width="4264" alt="full_integration_01" src="" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/fd02c624-a3ac-457e-aa8e-778f232a5070">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2a54bf3b-5545-4719-9ea1-df9718262764">
+  <img width="4264" alt="diagram_01" src="https://github.com/user-attachments/assets/466ab2fd-8b00-4257-ba45-8bdc81b4c269">
+</picture>
 
 > Above you can see DNA fully integrated with a production tracking application that also integrates with the media player. This allows DNA to pull data from the application as well as push data back when the note taking session is completed. 
 
