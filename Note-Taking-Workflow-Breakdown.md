@@ -59,9 +59,6 @@ Whether via email or through direct API integration with a production tracking t
 
 **Workflow Goal:** To capture and distill important information discussed in dailies meetings to create actionable next steps for artists and team members while supporting the macro goal.
 
-
-### User-flow Using Open RV, Base OS, and Libre Office Calc
-
 | Step | User Action | Tools Used | Pain Point | Outcome |
 |---|---|---|---|---|
 | Preparing a Review | Make and wrangle a list of versions for review. | OS Default File Manager, OpenRV | Adding versions one by one takes a long time. | Versions available in review software, but adding is slow. |
@@ -86,8 +83,6 @@ Whether via email or through direct API integration with a production tracking t
 **Macro Goal:** To maintain and communicate an accurate and up-to-date record of work done and to be done on media projects.
 
 **Workflow Goal:** To capture and distill important information discussed in dailies meetings to create actionable next steps for artists and team members while supporting the macro goal.
-
-### User-flow Using Open RV, Base OS, and DNA
 
 | Step | User Action | Tools Used | Pain Point | Outcome |
 |---|---|---|---|---|
