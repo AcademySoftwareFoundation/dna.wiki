@@ -11,10 +11,13 @@ To start a review, Coordinators typically prepare media in a playlist that they 
 ### Step 3: Media Playback
 Reviewing media means playing back media, and often a way to view that playback collaboratively. Many approach this with a presenter - viewer setup, like a video conference with screen sharing. Open-RV has a Live Review feature that allows users to select a version and have that be the version everyone else sees as well. 
 
-### Step 4: Taking and Saving Notes and Annotations
+### Step 4: Taking Notes and Making Annotations
 The core of any review session is capturing feedback in a way that's actionable and traceable. Notes in VFX workflows typically fall into several categories: frame-specific notes, overall version feedback, and general task direction. In addition to notes, many review platforms support multiple annotation types including text overlays, drawn shapes, arrows, and freehand sketching directly on the video timeline.
 
-### Step 5: Distributing Notes
+### Step 5: Saving Notes
+This is where notes are saved to the platform being used for note taking. Can be thought of as a git commit. In collaborative note taking environments, this is where you can see the notes others have added to your session.
+
+### Step 6: Distributing Notes
 Whether via email or through direct API integration with a production tracking tool, notes need to find their way to the relevant parties. Can think of this as a git-push to remote, where notes are shared for continuing tracking and collaboration. This is also where you'll see applications with options to generate exported files like CSVs or PDFs.
 
 ## Adding the Dailies Notes Assistant Workflow
