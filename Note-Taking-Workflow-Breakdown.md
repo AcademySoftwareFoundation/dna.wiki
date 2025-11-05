@@ -1,19 +1,25 @@
-> Note: *While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger companies in the industry. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.*
+## Universal Note Taking Steps
 
-## Universal Step 1: Organizing by Context
+While there are many ways to take notes in the M&E world, there are a few steps that have surfaced after being iterated on by many larger companies in the industry. This document hopes to start there, with what is mostly established as the important elements of the note-taking process, independent of what applications are used.
+
+### Step 1: Organizing by Context
 Notes need to be attached to a context. What is the note on? is it a recent version? or for the whole shot, and applied to all versions? The industry standard is to utilize relationships between versions, tasks, shots, sequences and so on. These relationships allow context for a note to be readily retrieved. Tracking and storing these relationships is what makes production tracking software so useful.
 
-## Universal Step 2: Review Preparation
+### Step 2: Review Preparation
 To start a review, Coordinators typically prepare media in a playlist that they can load into a review platform for media playback. Once a review platform is chosen, one important thing is to make sure the history of the work (earlier versions, notes) are also accessible for comparison. Many proprietary platforms do this natively.
 
-## Universal Step 3: Media Playback
+### Step 3: Media Playback
 Reviewing media means playing back media, and often a way to view that playback collaboratively. Many approach this with a presenter - viewer setup, like a video conference with screen sharing. Open-RV has a Live Review feature that allows users to select a version and have that be the version everyone else sees as well. 
 
-## Universal Step 4: Taking and Saving Notes and Annotations
+### Step 4: Taking and Saving Notes and Annotations
 The core of any review session is capturing feedback in a way that's actionable and traceable. Notes in VFX workflows typically fall into several categories: frame-specific notes, overall version feedback, and general task direction. In addition to notes, many review platforms support multiple annotation types including text overlays, drawn shapes, arrows, and freehand sketching directly on the video timeline.
 
-## Universal Step 5: Distributing Notes
+### Step 5: Distributing Notes
 Whether via email or through direct API integration with a production tracking tool, notes need to find their way to the relevant parties. Can think of this as a git-push to remote, where notes are shared for continuing tracking and collaboration. This is also where you'll see applications with options to generate exported files like CSVs or PDFs.
+
+## Adding the Dailies Notes Assistant Workflow
+
+### The Basics
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/0de2cd67-cc79-4ffc-a866-94f5872316d0">
@@ -23,7 +29,7 @@ Whether via email or through direct API integration with a production tracking t
 
 > The most important base elements of a collaborative media review session.
 
-## Adding the Dailies Notes Assistant Workflow
+### DNA
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/5cf88120-a8fb-4b3f-9fee-da213e7289e9">
@@ -33,7 +39,7 @@ Whether via email or through direct API integration with a production tracking t
 
 > Above you can see the DNA backend and frontend added to the note taking process. In a bare-bones standalone version, CSVs are exported from the DNA application for use in a production pipeline. 
 
-## Integrating DNA with a Production Tracking Application
+### Integrating DNA with a Production Tracking Application
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/fd02c624-a3ac-457e-aa8e-778f232a5070">
