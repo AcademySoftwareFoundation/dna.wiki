@@ -13,3 +13,14 @@ Perrine-5. Notes connect to correct ShotGrid context (version, task, shot). \
 Perrine-6. Needs accurate note transcripting. \
 
 Link to full user-story: https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#perrine-schaler---production-coordinator---advertising-agency-ex-mpc
+
+
+### SPI Users 01
+**Name:** Anonymous \
+**Role:** Production Coordinator \
+**Company:** Sony Pictures Imageworks \
+**Features needed based on user-story:** \
+SPI_01-1. Floating controls, collapsible UI
+SPI_01-2. Sync with SG playlists mid-review
+SPI_01-3.
+SPI_01-4.
