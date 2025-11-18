@@ -1,14 +1,14 @@
 > This document breaks down user stories into a format usable for wire-framing progress.
 
-Name: Perrine Schaler
-Role: Production Coordinator
-Company: Advertising agency; ex-MPC
-Features needed based on user-story:
-Perrine-1. Integration with ShotGrid for loading playlists.
-Perrine-2. Support for CSV usage for studios without ShotGrid.
-Perrine-3. Support for Google Meet for recording sessions.
-Perrine-4. Support for in-person meetings without Google Meet (hardware recording?).
-Perrine-5. Notes connect to correct ShotGrid context (version, task, shot).
-Perrine-6. Needs accurate note transcripting.
+**Name:** Perrine Schaler \
+**Role:** Production Coordinator \
+**Company:** Advertising agency; ex-MPC \
+**Features needed based on user-story:** \
+Perrine-1. Integration with ShotGrid for loading playlists. \
+Perrine-2. Support for CSV usage for studios without ShotGrid. \
+Perrine-3. Support for Google Meet for recording sessions. \
+Perrine-4. Support for in-person meetings without Google Meet (hardware recording?). \
+Perrine-5. Notes connect to correct ShotGrid context (version, task, shot). \
+Perrine-6. Needs accurate note transcripting. \
 
 Link to full user-story: https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#perrine-schaler---production-coordinator---advertising-agency-ex-mpc
