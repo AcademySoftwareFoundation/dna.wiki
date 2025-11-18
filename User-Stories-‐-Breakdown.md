@@ -11,7 +11,7 @@ Perrine-3. Support for Google Meet for recording sessions. \
 Perrine-4. Support for in-person meetings without Google Meet (hardware recording?). \
 Perrine-5. Notes connect to correct ShotGrid context (version, task, shot). \
 Perrine-6. Needs accurate note transcripting. \
-Link to full user-story: https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#perrine-schaler---production-coordinator---advertising-agency-ex-mpc
+**Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#perrine-schaler---production-coordinator---advertising-agency-ex-mpc
 
 
 ### SPI Users 01
