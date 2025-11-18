@@ -14,7 +14,7 @@ More info and user stories can be found here: https://github.com/AcademySoftware
 
 At this stage, we develop prototypes the satisfy the user stories. This helps us understand the user stories better and gives us an idea of the features and backend that will be needed. Most/All of the code may be throw away. The idea  at this stage is to move fast and design an app that will help guide us in the system design and the ticket creation. 
 
-<img width="1617" height="634" alt="image" src="https://github.com/user-attachments/assets/1bccdf4f-2ff2-49e1-81ad-c16fa8289cf2" />
+<img width="1617" alt="image" src="https://github.com/user-attachments/assets/1bccdf4f-2ff2-49e1-81ad-c16fa8289cf2" />
 
 Example Wireframe: In the case blocks are used however this can also be screenshots from the prototypes
 
