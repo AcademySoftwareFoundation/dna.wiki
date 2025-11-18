@@ -1,7 +1,7 @@
 Below is the proposed roadmap we will use for the planning of DNA.
 
 
-<img width="1581" height="565" alt="Screenshot 2025-11-17 at 1 00 42 PM" src="https://github.com/user-attachments/assets/5f41eae5-b880-465b-9a1c-fcecdeb9a3c9" />
+<img width="1581" alt="Screenshot 2025-11-17 at 1 00 42 PM" src="https://github.com/user-attachments/assets/5f41eae5-b880-465b-9a1c-fcecdeb9a3c9" />
 
 ## User stories
 
