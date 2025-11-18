@@ -3,7 +3,6 @@
 Name:
 Role:
 Company:
-User Story (formatted):
 Features requested:
 
 Link to full user-story:
