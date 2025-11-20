@@ -51,6 +51,30 @@ Lisa-5. Email for note distribution. # caution against this, each show has diffe
 
 ---
 
+### Yi-Shen
+**Name:** Yi-Shen \
+**Role:** Production Trainer \
+**Company:** Sony Pictures Imageworks \
+**Features needed based on user-story:**\
+Yi-Shen-1.
+Yi-Shen-2.
+Yi-Shen-3.
+**Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#yi-shen---production-trainer--shaina-wiarda---production-coordinator---sony-picture-imageworks
+
+---
+
+### Shaina
+**Name:** Shaina \
+**Role:** Production Coordinator \
+**Company:** Sony Pictures Imageworks \
+**Features needed based on user-story:**\
+Shaina-1.
+Shaina-2.
+Shaina-3.
+**Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#yi-shen---production-trainer--shaina-wiarda---production-coordinator---sony-picture-imageworks
+
+---
+
 ### SPI Users 01
 **Name:** Anonymous \
 **Role:** Production Coordinator \
