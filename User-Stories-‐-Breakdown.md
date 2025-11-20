@@ -1,5 +1,7 @@
 > This document breaks down user stories into a format usable for wire-framing progress.
 
+---
+
 ### Perrine
 **Name:** Perrine \
 **Role:** Production Coordinator \
@@ -32,6 +34,20 @@ Melanie-1. Need to add annotations directly from clients to notes. \
 **Features needed based on user-story:**\
 Andrea-1. AI Notes need to be taken manually during reviews.\
 **Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#andrea-rosado---production-coordinator---baked-studio
+
+---
+
+### Lisa
+**Name:** Lisa \
+**Role:** Production Manager \
+**Company:** Dreamworks Animation \
+**Features needed based on user-story:**\
+Lisa-1. Tagging of notes. \
+Lisa-2. Non-recorded meetings - need support for audio recorder for in-person.
+Lisa-3. Notes on assets # this really should be versions of assets no? \
+Lisa-4. Screenshots of Modelers showing through maya need to be attachable. \
+Lisa-5. Email for note distribution. # caution against this, each show has different formatting. \
+**Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#lisa-briggs---production-manager---dreamworks
 
 ---
 
