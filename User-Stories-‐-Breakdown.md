@@ -1,7 +1,7 @@
 > This document breaks down user stories into a format usable for wire-framing progress.
 
 ### Perrine
-**Name:** Perrine Schaler \
+**Name:** Perrine \
 **Role:** Production Coordinator \
 **Company:** Advertising agency; ex-MPC \
 **Features needed based on user-story:** \
@@ -13,6 +13,27 @@ Perrine-5. Notes connect to correct ShotGrid context (version, task, shot). \
 Perrine-6. Needs accurate note transcripting. \
 **Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#perrine-schaler---production-coordinator---advertising-agency-ex-mpc
 
+---
+
+### Melanie 
+**Name:** Melanie \
+**Role:** Production Manager \
+**Company:** Baked Studios \
+**Features needed based on user-story:** \
+Melanie-1. Need to add annotations directly from clients to notes. \
+**Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#melanie-mcdaniel---production-manager---baked-studio
+
+---
+
+### Andrea
+**Name:** Andrea \
+**Role:** Production Coordinator \
+**Company:** Baked Studios \
+**Features needed based on user-story:**\
+Andrea-1. AI Notes need to be taken manually during reviews.\
+**Link to full user-story:** https://github.com/AcademySoftwareFoundation/dna/wiki/User-Stories#andrea-rosado---production-coordinator---baked-studio
+
+---
 
 ### SPI Users 01
 **Name:** Anonymous \
