@@ -201,3 +201,37 @@ Acceptance Criteria:
 ### Strategic Considerations
 - ShotGrid review functionality is already robust
 - Focus on creating tools that complement rather than duplicate existing ShotGrid features
+
+
+
+## Jasmin Reed - Production Supervisor - WDAS
+
+### Process - Storyboard and script reviews
+- **Notes**: verbatim notes taken manually in Word Doc or Google Doc. 
+- **Distribution**: Shared via internal drive or Google Drive, and emailed out
+- **Media**: printed out scripts, whiteboard and projected storyboards on screen.
+- Shared via internal drive or Google Drive, and emailed out
+- Uses initials for people eg Tom Kinder = TK
+- Story Artists connect their machine / laptop to show work
+- Only or pitching the boards: sketches and boards + voice can be recorded for tempo 
+
+### Process - Visual dev, Character assets, Environment assets
+- Don’t use Shotgrid for notes
+- Use Word / Google Doc
+- **Distribution**: shared via internal drive or Google Drive, and emailed out
+
+### Process - Layout to Comp
+- Use Shotgrid, OpenRV
+- Same workflow as other studios using SG and RV
+
+### Process - Editorial
+- **Software**: Avid, has a type of timeline in it
+- Action point notes for sketch / image / script
+- All sessions in editors' room
+- **Distribution**: shared via internal drive or Google Drive, and emailed out
+
+
+### Security
+- Meetings not recorded for security reasons
+- A software to securely transcribe meetings has never been pitched
+- Production has asked for recordings/transcription of the long (6hrs) storyboard meetings due to verbatim requirement
