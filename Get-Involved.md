@@ -1,6 +1,6 @@
 ## Want to help shape the future of dailies notes in VFX & Animation?
 
-There are several ways you can get involved—whether you’re in production, development, research, or just curious. We’d love to have you.
+There are several ways you can get involved — whether you’re in production, development, research, or just curious. We’d love to have you.
 
 ---
 
@@ -18,7 +18,9 @@ Join us on Slack or drop into one of our weekly meetings!
 ---
 
 ## Join Slack  
-< _Add instructions here on how to join the Slack workspace_ >
+
+To join Slack click on this link: https://join.slack.com/t/academysoftwarefdn/shared_invite/zt-3nyy8gb41-yEKr7tPBgNO_D0XUmZGnWw
+
 
 Slack is the best place to:
 - Ask questions  
@@ -28,9 +30,12 @@ Slack is the best place to:
 
 Some channels that you can join:
 
-`# dailies-note-assistent-tech` - Channel for talking about the DNA project specificlly
+`# dailies-note-assistent-tech` - Channel for talking about the DNA project specifically.
 
 `# wg-ml` - Machine Learning Working group. We talk about the DNA project and other ml topics here. It is also where we talk about the agenda. 
+
+Feel free to say "Hi!" and to introduce yourself. We will be very happy to learn more about you and why you're interested in the group/project. We are quite a friendly bunch.
+
 
 ---
 
@@ -41,7 +46,7 @@ https://www.aswf.io/meeting-calendar/
 
 ### **wg-ml Weekly Sync**
 A discussion-focused meeting around machine learning topics.  
-Currently, much of the conversation centers on **DNA**, but it doesn’t have to—new topics are welcome.
+Currently, much of the conversation centers on **DNA**, but it doesn’t have to — new topics are welcome.
 
 > 💡 If you’d like to propose a topic, post in Slack a few days before the meeting.
 
