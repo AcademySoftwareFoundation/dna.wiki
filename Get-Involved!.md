@@ -26,6 +26,12 @@ Slack is the best place to:
 - Share feedback  
 - Coordinate contributions  
 
+Some channels that you can join:
+
+`# dailies-note-assistent-tech` - Channel for talking about the DNA project specificlly
+
+`# wg-ml` - Machine Learning Working group. We talk about the DNA project and other ml topics here. It is also where we talk about the agenda. 
+
 ---
 
 ## Join Our Weekly Meetings
