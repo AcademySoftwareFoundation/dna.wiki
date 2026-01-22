@@ -107,8 +107,8 @@ Check the **GitHub Issues** tab for tasks flagged for development. Issues are or
 
 We need a generic production management database (e.g. shotgrid) that has a decent size show, with shots, tasks, notes, and ideally daily transcripts.
 
-The current full proposal is (here)[https://docs.google.com/document/d/1zw5oVmGFDVVeOpxeB6CI_Ty3wGgMXvxHy3H9WHJbZAA/edit?tab=t.0#heading=h.nqu1wt1566p].
-A slide show is (here)[https://docs.google.com/presentation/d/1Zl7f5VcnwPUoYVJUSbzwBHBl4y3uT6BBZ_AN-K4wwPc/edit?slide=id.g3b8284bca7e_0_153#slide=id.g3b8284bca7e_0_153].
+The current full proposal is [here](https://docs.google.com/document/d/1zw5oVmGFDVVeOpxeB6CI_Ty3wGgMXvxHy3H9WHJbZAA/edit?tab=t.0#heading=h.nqu1wt1566p).
+A slide show is [here](https://docs.google.com/presentation/d/1Zl7f5VcnwPUoYVJUSbzwBHBl4y3uT6BBZ_AN-K4wwPc/edit?slide=id.g3b8284bca7e_0_153#slide=id.g3b8284bca7e_0_153).
 
 ---
 
